@@ -27,7 +27,7 @@ _This property will apply force to the ray in world space. This is good for thin
 
 ### **void** Fire ([Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) _Origin_, [Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) _DirectionWithMagnitude_, number _Velocity_, boolean _NoThread_ = false)
 
-_Fires a ray at _Origin_ in the direction of _DirectionWithMagnitude_, allowing the ray to travel only as far as the Magnitude of the _DirectionWithMagnitude_ value, at (_Velocity_) studs per second. If _NoThread_ is set to true, this function will yield until it has finished casting (either by hitting something or exceeding its maximum distance)._
+_Fires a ray at _Origin_ in the direction of _DirectionWithMagnitude_, allowing the ray to travel only as far as the Magnitude of the _DirectionWithMagnitude_ value. The ray will travel at (_Velocity_) studs per second. If _NoThread_ is set to true, this function will yield until it has finished casting (either by hitting something or exceeding its maximum distance)._
 
 ### **void** FireWithWhitelist ([Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) _Origin_, [Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) _DirectionWithMagnitude_, number _Velocity_, table List, boolean _NoThread_ = false)
 
