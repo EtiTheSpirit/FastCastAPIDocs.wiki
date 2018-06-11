@@ -2,4 +2,4 @@ Welcome to the FastCastAPIDocs wiki! This small wiki will store all of the infor
 
 **Check out the API here:** <https://github.com/XanTheDragon/FastCastAPIDocs/wiki/API>
 
-There's some important information involving some of the functions to this module! Please make sure you have read **https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Information**.
+**There's some important information involving some of the functions to this module!** Please make sure you have read <https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Information>.
