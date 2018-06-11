@@ -4,32 +4,49 @@
 ## Properties
 
 **integer** ~~RayLength~~
+
 _This property has been deprecated and removed. It will no longer do anything._
 
+
 **[Instance](http://wiki.roblox.com/index.php?title=API:Class/Instance)** IgnoreDescendantsInstance
+
 _This property functions identically to the IgnoreDescendantsInstance parameter of Roblox's [FindPartOnRay](http://wiki.roblox.com/index.php?title=API:Class/Workspace/FindPartOnRay) method. Any [BasePart](http://wiki.roblox.com/index.php?title=API:Class/BasePart)s within this instance will be ignored by the ray. __This will not apply if you call with a whitelist or blacklist.___
 
+
 **float** Gravity
+
 _This value defines how much gravity the projectile is affected by in studs/sec^2. The default value is 0, meaning there will be no gravity._
 
+
 **[Vector3](http://wiki.roblox.com/index.php?title=API:Vector3)** ExtraForce
+
 _This property will apply force to the ray in world space. This is good for things like wind or other factors that may determine some inaccuracy._
+
 
 ## Functions 
 
 **void** Fire ([Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) _Origin_, [Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) _DirectionWithMagnitude_, number _Velocity_, boolean _NoThread_ = false)
+
 _Fires a ray at _Origin_ in the direction of _DirectionWithMagnitude_, allowing the ray to travel only as far as the Magnitude of the _DirectionWithMagnitude_ value, at (_Velocity_) studs per second. If _NoThread_ is set to true, this function will yield until it has finished casting (either by hitting something or exceeding its maximum distance)._
 
+
 **void** FireWithWhitelist ([Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) _Origin_, [Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) _DirectionWithMagnitude_, number _Velocity_, table List, boolean _NoThread_ = false)
+
 _Functions identically to **Fire** but will take in a whitelist table under its _List_ argument. Only [BasePart](http://wiki.roblox.com/index.php?title=API:Class/BasePart)s within this table will be hit by the ray. Everything else is excluded._
 
+
 **void** FireWithBlacklist ([Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) _Origin_, [Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) _DirectionWithMagnitude_, number _Velocity_, table List, boolean _NoThread_ = false)
+
 _Functions identically to **Fire** but will take in a blacklist table under its _List_ argument. All [BasePart](http://wiki.roblox.com/index.php?title=API:Class/BasePart)s listed within this table will be ignored by the ray. Anything not in this table will be able to be hit._
+
 
 ## Events
 
 **[RBXScriptSignal](http://wiki.roblox.com/index.php?title=RBXScriptSignal)** RayHit( [BasePart](http://wiki.roblox.com/index.php?title=API:Class/BasePart) HitPart, [Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) HitPosition, [Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) NormalOfHit, [Material](http://wiki.roblox.com/index.php?title=API:Class/BasePart/Material) MaterialHit )
+
 _Fires when the ray hits something. This is identical to the data returned (not the input parameters) of the [FindPartOnRay](http://wiki.roblox.com/index.php?title=API:Class/Workspace/FindPartOnRay) method._
 
+
 **[RBXScriptSignal](http://wiki.roblox.com/index.php?title=RBXScriptSignal)** LengthChanged( [Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) OriginOfCast, [Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) OriginOfSegment, [Vector3](http://wiki.roblox.com/index.php?title=API:Vector3) EndOfSegment, number LengthOfSegment )
+
 _Fires every time the ray is updated (a new cast is made). The OriginOfCast value is the origin of the entire cast, which will be identical to that of the origin passed into the `:Fire()` method. OriginOfSegment and EndOfSegment are the start and end of the current cast segment respectively. The LengthOfSegment value is how long that segment is._
