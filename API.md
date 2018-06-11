@@ -10,7 +10,7 @@ _This property has been deprecated and removed. It will no longer do anything. I
 
 ### **[Instance](http://wiki.roblox.com/index.php?title=API:Class/Instance)** IgnoreDescendantsInstance
 
-_This property functions identically to the IgnoreDescendantsInstance parameter of Roblox's [FindPartOnRay](http://wiki.roblox.com/index.php?title=API:Class/Workspace/FindPartOnRay) method. Any [BasePart](http://wiki.roblox.com/index.php?title=API:Class/BasePart)s within this instance will be ignored by the ray. __This will not apply if you call with a whitelist or blacklist.___
+_This property functions identically to the IgnoreDescendantsInstance parameter of Roblox's [FindPartOnRay](http://wiki.roblox.com/index.php?title=API:Class/Workspace/FindPartOnRay) method. Any [BasePart](http://wiki.roblox.com/index.php?title=API:Class/BasePart)s within this instance will be ignored by the ray. __This value is not used in the FireWithWhitelist and FireWithBlacklist methods.___
 
 
 ### **float** Gravity
