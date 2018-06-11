@@ -6,7 +6,7 @@
 
 ### **integer** ~~RayLength~~
 
-_This property has been deprecated and removed. It will no longer do anything._
+_This property has been deprecated and removed. It will no longer do anything. It has been kept here for the V4 update so that people know._
 
 ### **[Instance](http://wiki.roblox.com/index.php?title=API:Class/Instance)** IgnoreDescendantsInstance
 
@@ -21,6 +21,10 @@ _This value defines how much gravity the projectile is affected by in studs/sec^
 ### **[Vector3](http://wiki.roblox.com/index.php?title=API:Vector3)** ExtraForce
 
 _This property will apply force to the ray in world space. This is good for things like wind or other factors that may determine some inaccuracy._
+
+### **boolean** HasPhysics _[readonly]_
+
+_This property will be set to true if the ray needs to use physics-based movement. Please see (the Information page)[https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Information] for information involving physics.
 
 ***
 ## Functions 
