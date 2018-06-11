@@ -4,7 +4,7 @@
 ## Properties
 
 **integer** ~~RayLength~~
-` `
+``` ```
 _This property has been deprecated and removed. It will no longer do anything._
 
 **[Instance](http://wiki.roblox.com/index.php?title=API:Class/Instance)** IgnoreDescendantsInstance
