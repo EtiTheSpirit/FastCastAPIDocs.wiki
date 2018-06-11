@@ -24,7 +24,7 @@ _This property will apply force to the ray in world space. This is good for thin
 
 ### **boolean** HasPhysics _[readonly]_
 
-_This property will be set to true if the ray needs to use physics-based movement. Please see (the Information page)[https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Information] for information involving physics.
+_This property will be set to true if the ray needs to use physics-based movement. Please see (the Information page)[https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Information] for information involving physics._
 
 ***
 ## Functions 
