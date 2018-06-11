@@ -4,4 +4,4 @@
 
 By default, FastCast will _not_ use physics. **This means that the one-frame delay will not be notable if physics is off.** Physics will be marked as **on** if **Gravity is not 0** or if **ExtraForce is not a zero-vector.** This means that you will only see the physics delays if you set these values to something that would change the direction of the ray in realtime.
 
-The missed cast in physics-scenarios will not likely have much of an impact as it basically means the weapon fires one frame after the user clicks.
+Unfortunately this issue cannot be fixed without sacrificing accuracy, which will have worse results than a delay. Please mind that this delay is only one Heartbeat in length, which is about 1/60th of a second. This should not pose any negative impacts for players.
