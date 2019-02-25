@@ -4,7 +4,7 @@
 ```diff
 + Velocity Inheritance added! You can now specify the bullet's velocity as a Vector3 (where it was originally just a number). This was suggested by user "JetIagged" (https://www.roblox.com/users/898618/profile/)
 * Fixed a bug with the example gun causing the bullet to shoot backwards. This was not an error with the module.
-- Deprecated NoThread property. Having this set to true will cause a warning to be thrown, and it will be removed in the future.
+- Deprecated NoThread property. Having this set to true will cause a warning to be thrown.
 ```
 
 ***
