@@ -1,6 +1,6 @@
 # Official API Documentation for FastCast.
 
-[1]:https://developer.roblox.com/api-reference/datatype/RBXScriptSignal
+[1]:https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Custom-Classes#rbxluascriptsignal
 [2]:https://developer.roblox.com/api-reference/datatype/Vector3
 [3]:https://developer.roblox.com/api-reference/class/BasePart
 [4]:https://developer.roblox.com/api-reference/function/Workspace/FindPartOnRay
@@ -47,11 +47,11 @@ _Functions identically to **Fire** but will take in a blacklist table under its 
 ***
 ## Events
 
-#### **[RBXScriptSignal][1]** RayHit( [BasePart][3] HitPart, [Vector3][2] HitPosition, [Vector3][2] NormalOfHit, [Material][6] MaterialHit, [BasePart][3] CosmeticBulletObject )
+#### **[RBXLuaScriptSignal][1]** RayHit( [BasePart][3] HitPart, [Vector3][2] HitPosition, [Vector3][2] NormalOfHit, [Material][6] MaterialHit, [BasePart][3] CosmeticBulletObject )
 
 _Fires when the ray hits something. This is identical to the data returned (not the input parameters) of the [FindPartOnRay][4] method for the first four values. The `CosmeticBulletObject` parameter will be identical to the parameter passed into one of the three Fire methods._
 
-#### **[RBXScriptSignal][1]** LengthChanged( [Vector3][2] OriginOfCast, [Vector3][2] OriginOfSegment, [Vector3][2] DirectionOfSegment, number LengthOfSegment, [BasePart][3] CosmeticBulletObject )
+#### **[RBXLuaScriptSignal][1]** LengthChanged( [Vector3][2] OriginOfCast, [Vector3][2] OriginOfSegment, [Vector3][2] DirectionOfSegment, number LengthOfSegment, [BasePart][3] CosmeticBulletObject )
 
 _Fires every time the ray is updated (a new cast is made). The OriginOfCast value is the origin of the entire cast, which will be identical to that of the origin passed into the `:Fire()` method. OriginOfSegment is self-explanatory (origin of the current segment). The DirectionOfSegment is the direction of the segment. The LengthOfSegment value is how long that segment is. The `CosmeticBulletObject` parameter will be identical to the parameter passed into one of the three Fire methods._
 ***
