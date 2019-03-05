@@ -7,7 +7,7 @@ A Caster is the object created when you call FastCast.new(). It features all of 
 An unofficial wrapped variant of an [RBXScriptSignal](https://developer.roblox.com/api-reference/datatype/RBXScriptSignal) featuring versatile API used to create custom events. This object is created via the Signal module included in FastCast through the `Signal:CreateNewSignal()` method.
 
 #### **RBXLuaScriptSignalConnection** Connect(Function _f_)
-Runs `f` when the event fires including the arguments specified when fired.
+Runs `f` when the event fires, passing in all of the arguments specified in Fire(...) to this function.
 
 #### **Tuple** Wait()
 Delays the current thread until the event has fired, returning all of the arguments specified when the event was fired.
