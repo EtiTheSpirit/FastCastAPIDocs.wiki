@@ -7,6 +7,58 @@
 [5]:https://developer.roblox.com/api-reference/class/Instance
 [6]:https://developer.roblox.com/api-reference/enum/Material
 
+# Version 7.0.3
+***
+## Properties
+
+#### **[Instance][5]** IgnoreDescendantsInstance
+
+_This property functions identically to the IgnoreDescendantsInstance parameter of Roblox's [FindPartOnRay][4] method. Any [BasePart][3]s within this instance will be ignored by the ray. __This value is not used in the FireWithWhitelist and FireWithBlacklist methods.___
+
+
+#### **float** Gravity
+
+_This value defines how much gravity the projectile is affected by in studs/sec^2. The default value is 0, meaning there will be no gravity._
+
+
+#### **[Vector3][2]** ExtraForce
+
+_This property will apply force to the ray in world space. This is good for things like wind or other factors that may determine some inaccuracy. Please see `Fire` if you need to specify force per-cast._
+
+#### **boolean** HasPhysics _[readonly]_
+
+_This property will be set to true if the ray needs to use physics-based movement. Please see [the Information page](https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Information) for information involving physics._
+
+***
+## Functions 
+
+#### **void** Fire ([Vector3][2] _Origin_, [Vector3][2] _DirectionWithMagnitude_, Variant<number, [Vector3][2]> _Velocity_, [BasePart][3] CosmeticBulletObject = nil, [Vector3][2] _BulletAcceleration_)
+
+_Fires a ray at _Origin_ in the direction of _DirectionWithMagnitude_, allowing the ray to travel only as far as the Magnitude of the _DirectionWithMagnitude_ value. The ray will travel at (_Velocity_) studs per second if it is specified as a number. If _Velocity_ is specified as a Vector3, the bullet will use the specified velocity (In physics cases, this is the initial velocity of the bullet). If _CosmeticBulletObject_ is specified, this part will be treated like a bullet intended explicitly for cosmetic purposes. No matter what, the ray will not hit or interact with this part. If _BulletAcceleration_ is specified, the specific bullet that the caster is firing will have the force applied to it. This is an alternative to using ExtraForce should you need to have different acceleration between bullets. 
+
+N.b. you should change velocity if you are trying to make whatever you are firing inaccurate, since acceleration increases speed over time._
+
+#### **void** FireWithWhitelist ([Vector3][2] _Origin_, [Vector3][2] _DirectionWithMagnitude_, Variant<number, [Vector3][2]> _Velocity_, table List, [BasePart][3] CosmeticBulletObject = nil, **[Deprecated]** boolean _NoThread_ = false)
+
+_Functions identically to **Fire** but will take in a whitelist table under its _List_ argument. Only [BasePart](http://wiki.roblox.com/index.php?title=API:Class/BasePart)s within this table will be hit by the ray. Everything else is excluded. If _CosmeticBulletObject_ is specified, it - similarly to the normal fire method - will be ignored in all cases, even if it's whitelisted._
+
+#### **void** FireWithBlacklist ([Vector3][2] _Origin_, [Vector3][2] _DirectionWithMagnitude_, Variant<number, [Vector3][2]> _Velocity_, table List, [BasePart][3] CosmeticBulletObject = nil, **[Deprecated]** boolean _NoThread_ = false)
+
+_Functions identically to **Fire** but will take in a blacklist table under its _List_ argument. All [BasePart](http://wiki.roblox.com/index.php?title=API:Class/BasePart)s listed within this table will be ignored by the ray. Anything not in this table will be able to be hit, with the exception of the CosmeticBulletObject (if applicable)._
+
+***
+## Events
+
+#### **[RBXLuaScriptSignal][1]** RayHit( [BasePart][3] HitPart, [Vector3][2] HitPosition, [Vector3][2] NormalOfHit, [Material][6] MaterialHit, [BasePart][3] CosmeticBulletObject )
+
+_Fires when the ray hits something. This is identical to the data returned (not the input parameters) of the [FindPartOnRay][4] method for the first four values. The `CosmeticBulletObject` parameter will be identical to the parameter passed into one of the three Fire methods._
+
+#### **[RBXLuaScriptSignal][1]** LengthChanged( [Vector3][2] OriginOfCast, [Vector3][2] OriginOfSegment, [Vector3][2] DirectionOfSegment, number LengthOfSegment, [BasePart][3] CosmeticBulletObject )
+
+_Fires every time the ray is updated (a new cast is made). The OriginOfCast value is the origin of the entire cast, which will be identical to that of the origin passed into the `:Fire()` method. OriginOfSegment is self-explanatory (origin of the current segment). The DirectionOfSegment is the direction of the segment. The LengthOfSegment value is how long that segment is. The `CosmeticBulletObject` parameter will be identical to the parameter passed into one of the three Fire methods._
+***
+***
+
 # Version 6.0.13
 ***
 ## Properties
