@@ -1,5 +1,14 @@
 # This document goes over the changes made in any patches.
 
+## FastCast 7.0.3
+```diff
++ Added new BulletAcceleration parameter. Specifying this allows you to apply acceleration on a per-bullet basis (As an alternative to Caster.ExtraForce)
+- Removed NoThread parameter
+```
+
+***
+***
+
 ## FastCast 6.0.13
 ```diff
 + Vector3 Velocity added! You can now specify the bullet's velocity as a Vector3 (where it was originally just a number). This was suggested by user "JetIagged" (https://www.roblox.com/users/898618/profile/)
