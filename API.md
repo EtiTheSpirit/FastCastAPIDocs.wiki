@@ -44,7 +44,7 @@ _Functions identically to **Fire** but will take in a whitelist table under its 
 
 #### **void** FireWithBlacklist ([Vector3][2] _Origin_, [Vector3][2] _DirectionWithMagnitude_, Variant<number, [Vector3][2]> _Velocity_, table List, [BasePart][3] CosmeticBulletObject = nil, **[Deprecated]** boolean _NoThread_ = false)
 
-_Functions identically to **Fire** but will take in a blacklist table under its _List_ argument. All [BasePart](http://wiki.roblox.com/index.php?title=API:Class/BasePart)s listed within this table will be ignored by the ray. Anything not in this table will be able to be hit, with the exception of the CosmeticBulletObject (if applicable)._
+_Functions identically to **Fire** but will take in a blacklist table under its _List_ argument. All [BasePart](http://wiki.roblox.com/index.php?title=API:Class/BasePart)s listed within this table will be ignored by the ray, allowing casts to fire through them._
 
 ***
 ## Events
