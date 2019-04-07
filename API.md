@@ -7,7 +7,7 @@
 [5]:https://developer.roblox.com/api-reference/class/Instance
 [6]:https://developer.roblox.com/api-reference/enum/Material
 
-# Version 7.0.3
+# Version 7.0.0
 ***
 ## Properties
 
