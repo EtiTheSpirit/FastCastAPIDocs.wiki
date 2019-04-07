@@ -1,6 +1,6 @@
 # This document goes over the changes made in any patches.
 
-## FastCast 7.0.3
+## FastCast 7.0.0
 ```diff
 + Added new BulletAcceleration parameter. Specifying this allows you to apply acceleration on a per-bullet basis (As an alternative to Caster.ExtraForce)
 + Re-added the Signal module into the FastCast module itself as requiring by ID is not possible on the clientside.
