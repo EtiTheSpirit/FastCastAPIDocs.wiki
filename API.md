@@ -34,17 +34,17 @@ _This property will be set to true if the ray needs to use physics-based movemen
 ***
 ## Functions 
 
-#### **void** Fire ([Vector3][2] _Origin_, [Vector3][2] _DirectionWithMagnitude_, Variant<number, [Vector3][2]> _Velocity_, [BasePart][3] CosmeticBulletObject = nil, [Vector3][2] _BulletAcceleration_)
+#### **void** Fire ([Vector3][2] _Origin_, [Vector3][2] _DirectionWithMagnitude_, Variant<number, [Vector3][2]> _Velocity_, [BasePart][3] _CosmeticBulletObject_ = nil, [Vector3][2] _BulletAcceleration_)
 
 _Fires a ray at _Origin_ in the direction of _DirectionWithMagnitude_, allowing the ray to travel only as far as the Magnitude of the _DirectionWithMagnitude_ value. The ray will travel at (_Velocity_) studs per second if it is specified as a number. If _Velocity_ is specified as a Vector3, the bullet will use the specified velocity (In physics cases, this is the initial velocity of the bullet). If _CosmeticBulletObject_ is specified, this part will be treated like a bullet intended explicitly for cosmetic purposes. No matter what, the ray will not hit or interact with this part. If _BulletAcceleration_ is specified, the specific bullet that the caster is firing will have the force applied to it. This is an alternative to using ExtraForce should you need to have different acceleration between bullets._
 
 ###### N.b. it is possible for HasPhysics to return false even if you specify acceleration for a cast. HasPhysics is still exclusively set to true if `Gravity` or `ExtraForce` have been set to non-zero values.
 
-#### **void** FireWithWhitelist ([Vector3][2] _Origin_, [Vector3][2] _DirectionWithMagnitude_, Variant<number, [Vector3][2]> _Velocity_, table List, [BasePart][3] CosmeticBulletObject = nil, **[Deprecated]** boolean _NoThread_ = false)
+#### **void** FireWithWhitelist ([Vector3][2] _Origin_, [Vector3][2] _DirectionWithMagnitude_, Variant<number, [Vector3][2]> _Velocity_, table List, [BasePart][3] _CosmeticBulletObject_ = nil, [Vector3][2] _BulletAcceleration_)
 
 _Functions identically to **Fire** but will take in a whitelist table under its _List_ argument. Only [BasePart](http://wiki.roblox.com/index.php?title=API:Class/BasePart)s within this table will be hit by the ray. Everything else is excluded. If _CosmeticBulletObject_ is specified, it - similarly to the normal fire method - will be ignored in all cases, even if it's whitelisted._
 
-#### **void** FireWithBlacklist ([Vector3][2] _Origin_, [Vector3][2] _DirectionWithMagnitude_, Variant<number, [Vector3][2]> _Velocity_, table List, [BasePart][3] CosmeticBulletObject = nil, **[Deprecated]** boolean _NoThread_ = false)
+#### **void** FireWithBlacklist ([Vector3][2] _Origin_, [Vector3][2] _DirectionWithMagnitude_, Variant<number, [Vector3][2]> _Velocity_, table List, [BasePart][3] _CosmeticBulletObject_ = nil, [Vector3][2] _BulletAcceleration_)
 
 _Functions identically to **Fire** but will take in a blacklist table under its _List_ argument. All [BasePart](http://wiki.roblox.com/index.php?title=API:Class/BasePart)s listed within this table will be ignored by the ray, allowing casts to fire through them._
 
