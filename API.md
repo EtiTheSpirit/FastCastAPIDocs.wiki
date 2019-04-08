@@ -25,6 +25,8 @@ _This value defines how much gravity the projectile is affected by in studs/sec^
 
 _This property will apply force to the ray in world space. This is good for things like wind or other factors that may determine some inaccuracy. Please see `Fire` if you need to specify force per-cast._
 
+###### N.b. this value will cause adverse effects if changed while any cast is actively running. The cast will instantly move over to a different location based on the new value, *not* change its curvature mid-flight.
+
 #### **boolean** HasPhysics _[readonly]_
 
 _This property will be set to true if the ray needs to use physics-based movement. Please see [the Information page](https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Information) for information involving physics._
