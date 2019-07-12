@@ -25,7 +25,7 @@ _This value defines how much gravity the projectile is affected by in studs/sec^
 
 _This property will apply force to the ray in world space. This is good for things like wind or other factors that may determine some inaccuracy. Please see `Fire` if you need to specify force per-cast._
 
-###### N.b. this value will cause adverse effects if changed while any cast is actively running. The cast will instantly move over to a different location based on the new value, *not* change its curvature mid-flight.
+###### N.b. Changing this value while any cast is actively running will cause adverse effects. The cast will instantly snap over to a different location based on the new value as if the bullet was always experiencing the specified force, *not* change its curvature mid-flight.
 
 #### **boolean** HasPhysics _[readonly]_
 
