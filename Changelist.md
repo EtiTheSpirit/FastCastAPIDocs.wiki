@@ -1,6 +1,13 @@
 # This document goes over the changes made in any patches.
 
-## FastCast 8.0.0 // FastCast Redux 1.0.0
+## FastCast 8.1.0
+```diff
++ Added IgnoreWater parameter as requested by user 0_1195
+* Organized the code a little bit.
+```
+<a href="https://devforum.roblox.com/t/making-a-combat-game-with-ranged-weapons-fastcast-may-be-the-module-for-you/133474/132?u=etithespirit">Click here to see the request</a>
+
+## FastCast 8.0.0 // FastCast Redux Release
 ```diff
 + Complete rewrite of the entire module from the ground up. Code is far more efficient and clean.
 * Changed parameters of Fire, FireWithWhitelist, and FireWithBlacklist. See API docs for more info.
