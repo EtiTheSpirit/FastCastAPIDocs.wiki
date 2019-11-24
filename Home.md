@@ -4,4 +4,6 @@ Welcome to the FastCastAPIDocs wiki! This small wiki will store all of the infor
 
 **Look at the Lua Source here:** <https://github.com/XanTheDragon/FastCastAPIDocs/blob/master/FastCast.lua>
 
-**There's some important information involving some of the functions to this module!** Please make sure you have read <https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Information>.
+**Get the Roblox code here:** <https://www.roblox.com/library/4453855787/FastCast-Redux>
+
+**Read about it here:** <https://devforum.roblox.com/t/making-a-combat-game-with-ranged-weapons-fastcast-may-be-the-module-for-you/133474>
