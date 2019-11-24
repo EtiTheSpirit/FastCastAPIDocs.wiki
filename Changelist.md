@@ -1,5 +1,13 @@
 # This document goes over the changes made in any patches.
 
+## FastCast 8.0.0 // FastCast Redux 1.0.0
+```diff
++ Complete rewrite of the entire module from the ground up. Code is far more efficient and clean.
+* Changed parameters of Fire, FireWithWhitelist, and FireWithBlacklist. See API docs for more info.
+- Removed global Gravity property. This is now specified per-fire. It is also a Vector3.
+- Removed global IgnoreDescendantsInstance property. This is now specified per-fire.
+- Removed global ExtraForce property. This has been merged with Gravity.
+
 ## FastCast 7.0.0
 ```diff
 + Added new BulletAcceleration parameter. Specifying this allows you to apply acceleration on a per-bullet basis (As an alternative to Caster.ExtraForce)
