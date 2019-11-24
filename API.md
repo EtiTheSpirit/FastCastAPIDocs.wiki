@@ -7,7 +7,7 @@
 [5]:https://developer.roblox.com/api-reference/class/Instance
 [6]:https://developer.roblox.com/api-reference/enum/Material
 
-# Version 8.1.0 // FastCast Redux
+# Version 8.1.0
 ***
 ## Functions
 #### **void** Fire ([Vector3][2] _origin_, [Vector3][2] _directionWithMagnitude_, Variant<number, [Vector3][2]> _velocity_, [BasePart][3] _cosmeticBulletObject_ = nil, [Instance][5] _ignoreDescendantsInstance_ = nil, boolean _ignoreWater_, [Vector3][2] _bulletAcceleration_ = Vector3.new())
@@ -36,7 +36,7 @@ _Fires every time the ray is updated (a new cast is made). The OriginOfCast valu
 ***
 
 
-# Version 8.0.0 // FastCast Redux
+# Version 8.0.0 // FastCast Redux Release
 ***
 ## Functions
 #### **void** Fire ([Vector3][2] _origin_, [Vector3][2] _directionWithMagnitude_, Variant<number, [Vector3][2]> _velocity_, [BasePart][3] _cosmeticBulletObject_ = nil, [Instance][5] _ignoreDescendantsInstance_ = nil, [Vector3][2] _bulletAcceleration_ = Vector3.new())
