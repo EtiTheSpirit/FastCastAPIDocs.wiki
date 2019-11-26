@@ -1,12 +1,16 @@
 # This document goes over the changes made in any patches.
-
+## FastCast 8.1.1
+```diff
+* Fix bug reported by user Spooce -- Failing to pass in bulletAcceleration caused the physics calulation function to error.
+```
+***
 ## FastCast 8.1.0
 ```diff
 + Added IgnoreWater parameter as requested by user 0_1195
 * Organized the code a little bit.
 ```
 <a href="https://devforum.roblox.com/t/making-a-combat-game-with-ranged-weapons-fastcast-may-be-the-module-for-you/133474/132?u=etithespirit">Click here to see the request</a>
-
+***
 ## FastCast 8.0.0 // FastCast Redux Release
 ```diff
 + Complete rewrite of the entire module from the ground up. Code is far more efficient and clean.
@@ -14,7 +18,7 @@
 - Removed global Gravity property. This is now specified per-fire. It is also a Vector3.
 - Removed global IgnoreDescendantsInstance property. This is now specified per-fire.
 - Removed global ExtraForce property. This has been merged with Gravity.
-
+***
 ## FastCast 7.0.0
 ```diff
 + Added new BulletAcceleration parameter. Specifying this allows you to apply acceleration on a per-bullet basis (As an alternative to Caster.ExtraForce)
@@ -22,7 +26,6 @@
 - Removed NoThread parameter
 ```
 
-***
 ***
 
 ## FastCast 6.0.13
@@ -33,7 +36,7 @@
 ```
 
 ***
-***
+
 ## FastCast 5.1.0
 
 ```diff
@@ -42,5 +45,5 @@
 ```
 
 ***
-***
+
 No prior versions have been documented.
