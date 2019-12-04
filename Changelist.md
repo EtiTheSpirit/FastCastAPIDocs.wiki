@@ -18,6 +18,7 @@
 - Removed global Gravity property. This is now specified per-fire. It is also a Vector3.
 - Removed global IgnoreDescendantsInstance property. This is now specified per-fire.
 - Removed global ExtraForce property. This has been merged with Gravity.
+```
 ***
 ## FastCast 7.0.0
 ```diff
