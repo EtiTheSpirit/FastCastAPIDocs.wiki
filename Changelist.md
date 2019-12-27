@@ -1,4 +1,10 @@
 # This document goes over the changes made in any patches.
+## FastCast 9.0.0
+```diff
++ Added bullet piercing. See docs for more info.
++ Added some debug logging which is disabled by default.
+```
+***
 ## FastCast 8.1.1
 ```diff
 * Fix bug reported by user Spooce -- Failing to pass in bulletAcceleration caused the physics calulation function to error.
