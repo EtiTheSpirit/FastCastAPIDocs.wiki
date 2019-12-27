@@ -6,7 +6,36 @@
 [4]:https://developer.roblox.com/api-reference/function/Workspace/FindPartOnRay
 [5]:https://developer.roblox.com/api-reference/class/Instance
 [6]:https://developer.roblox.com/api-reference/enum/Material
+[7]:https://developer.roblox.com/en-us/articles/Function
 
+# Version 9.0.0
+***
+## Functions
+#### **void** Fire ([Vector3][2] _origin_, [Vector3][2] _directionWithMagnitude_, Variant<number, [Vector3][2]> _velocity_, [BasePart][3] _cosmeticBulletObject_ = nil, [Instance][5] _ignoreDescendantsInstance_ = nil, boolean _ignoreWater_ = false, [Vector3][2] _bulletAcceleration_ = Vector3.new(), [Function][7]<boolean, [BasePart][3], [Vector3][2], [Vector3][2], [Material][6]> canPierceFunction)
+
+Fires a cast starting at _origin_ in the direction of _directionWithMagnitude_ with the specified _velocity_ (a number moves it in the same direction of _directionWithMagnitude_ with the given value serving as speed, whereas a [Vector3][2] is velocity in world space). _cosmeticBulletObject_ can be optionally specified to create a bullet object that is always ignored no matter what. If specified, any instance that is a descendant of _ignoreDescendantsInstance_ will be ignored by the ray. If true, _ignoreWater_ will cause the ray to ignore terrain water. If specified, _bulletAcceleration_ will be a constant force applied to the cast. Use this for wind or gravity. If specified, _canPierceFunction_ is a function that takes in parameters identical to the RayHit event (minus the CosmeticBulletObject parameter) and should return a boolean where `true` equates to *"YES, the current cast CAN pierce the hit part."* and `false` equates to *"NO, the current cast CAN NOT pierce the hit part."*
+
+#### **void** FireWithWhitelist ([Vector3][2] _origin_, [Vector3][2] _directionWithMagnitude_, Variant<number, [Vector3][2]> _velocity_, table _whitelist_, [BasePart][3] _cosmeticBulletObject_ = nil, boolean _ignoreWater_ = false, [Vector3][2] _bulletAcceleration_ = Vector3.new(), [Function][7]<boolean, [BasePart][3], [Vector3][2], [Vector3][2], [Material][6]> canPierceFunction)
+
+Identical to _Fire_ with the exception of _ignoreDescendantsInstance_ being exchanged for a _whitelist_ table. Only the [BasePart][3]s in this table will be hit by the ray. Everything else will be ignored. _cosmeticBulletObject_ will never be hit, even if it's in the whitelist. If true, _ignoreWater_ will cause the ray to ignore terrain water. 
+
+#### **void** FireWithBlacklist ([Vector3][2] _origin_, [Vector3][2] _directionWithMagnitude_, Variant<number, [Vector3][2]> _velocity_, table _blacklist_, [BasePart][3] _cosmeticBulletObject_ = nil, boolean _ignoreWater_ = false, [Vector3][2] _bulletAcceleration_ = Vector3.new(), [Function][7]<boolean, [BasePart][3], [Vector3][2], [Vector3][2], [Material][6]> canPierceFunction)
+
+Identical to _FireWithWhitelist_, except the whitelist has been replaced with a blacklist -- The [BasePart][3]s that are specified in _blacklist_ will be ignored by the ray, whereas everything else can be hit. _cosmeticBulletObject_ will never be hit, even if it's not in the blacklist. If true, _ignoreWater_ will cause the ray to ignore terrain water. 
+
+***
+## Events
+
+#### **[RBXLuaScriptSignal][1]** RayHit([BasePart][3] hitPart, [Vector3][2] hitPosition, [Vector3][2] normalOfHit, [Material][6] materialHit, [BasePart][3] cosmeticBulletObject)
+
+_Fires when the ray hits something. This is identical to the data returned (not the input parameters) of the [FindPartOnRay][4] method for the first four values. The `CosmeticBulletObject` parameter will be identical to the parameter passed into one of the three Fire methods._
+
+#### **[RBXLuaScriptSignal][1]** LengthChanged([Vector3][2] originOfCast, [Vector3][2] originOfSegment, [Vector3][2] directionOfSegment, number lengthOfSegment, [BasePart][3] cosmeticBulletObject)
+
+_Fires every time the ray is updated (a new cast is made). The OriginOfCast value is the origin of the entire cast, which will be identical to that of the origin passed into the `:Fire()` method. OriginOfSegment is self-explanatory (origin of the current segment). The DirectionOfSegment is the direction of the segment. The LengthOfSegment value is how long that segment is. The `CosmeticBulletObject` parameter will be identical to the parameter passed into one of the three Fire methods._
+
+***
+***
 # Version 8.1.0
 ***
 ## Functions
