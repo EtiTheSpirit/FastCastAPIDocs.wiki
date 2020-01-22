@@ -1,4 +1,9 @@
 # This document goes over the changes made in any patches.
+## FastCast 9.0.1
+```diff
+* Fixed bug reported by 0_1195 where FireWithWhitelist and FireWithBlacklist did not allow for the use of piercing.
+```
+***
 ## FastCast 9.0.0
 ```diff
 + Added bullet piercing. See docs for more info.
