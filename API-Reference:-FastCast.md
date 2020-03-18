@@ -1,4 +1,4 @@
-# FastCast
+# FastCast (WIP)
 FastCast is the root type of the module. It allows access to creating new Caster objects.
 
 # Constructors
