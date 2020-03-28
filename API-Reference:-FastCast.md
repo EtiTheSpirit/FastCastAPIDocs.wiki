@@ -3,7 +3,7 @@ FastCast is the root type of the module. It allows access to creating new Caster
 
 # Constructors
 ### [Caster][1] FastCast.new()
-Construct a new Caster instance.
+Construct a new [Caster][1] instance, which represents an entire gun or other projectile launching system.
 
 # Properties
 ### boolean DebugLogging
