@@ -1,6 +1,3 @@
-# Caster
-A Caster is the object created when you call FastCast.new(). It features all of the properties, functions, and events listed on [The API](https://github.com/XanTheDragon/FastCastAPIDocs/wiki/API). Please see this page for all information.
-
 ***
 
 # RBXLuaScriptSignal
