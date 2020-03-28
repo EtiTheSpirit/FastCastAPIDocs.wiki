@@ -1,5 +1,5 @@
 # Caster
-A caster is an object that represents a type of ranged weapon (or whatever the module is representing). It provides a means of firing projectiles.
+A caster is an object that represents a type of ranged weapon (or whatever the module is representing). It provides a means of firing projectiles as well as keeping track of these projectiles.
 
 # Methods
 ### void Fire ([Vector3][2] *origin*, [Vector3][2] *directionWithMagnitude*, Variant<Vector3, number> *velocity*, [[BasePart][3] *cosmeticBulletObject* = nil], [[Instance][5] *ignoreDescendantsInstance* = nil], [boolean *ignoreWater* = false], [[Vector3][2] *bulletAcceleration* = Vector3.new()], [[Function][7]<boolean, [BasePart][3], [Vector3][2], [Vector3][2], [Material][6]> *canPierceFunction* = nil])
