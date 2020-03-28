@@ -1,4 +1,5 @@
-# Official API Documentation for FastCast.
+# THIS PAGE IS OUTDATED. It is here for legacy purposes!
+## Go here for the new stuff: https://github.com/XanTheDragon/FastCastAPIDocs/wiki/API-Reference:-FastCast
 
 [1]:https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Custom-Classes#rbxluascriptsignal
 [2]:https://developer.roblox.com/api-reference/datatype/Vector3
