@@ -1,4 +1,4 @@
-# Caster (WIP)
+# Caster
 A caster is an object that represents a type of ranged weapon (or whatever the module is representing). It provides a means of firing projectiles.
 
 # Methods
