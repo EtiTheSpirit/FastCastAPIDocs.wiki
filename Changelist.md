@@ -1,4 +1,9 @@
 # This document goes over the changes made in any patches.
+## FastCast 9.0.2
+```diff
+* The material parameter of RayHit will now be Enum.Material.Air instead of nil if nothing is hit.
+```
+
 ## FastCast 9.0.1
 ```diff
 * Fixed bug reported by 0_1195 where FireWithWhitelist and FireWithBlacklist did not allow for the use of piercing.
