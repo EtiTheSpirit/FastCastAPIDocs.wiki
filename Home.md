@@ -1,6 +1,6 @@
 Welcome to the FastCastAPIDocs wiki! This small wiki will store all of the information on how to use FastCast and what functionality it offers.
 
-**Check out the API here:** <https://github.com/XanTheDragon/FastCastAPIDocs/wiki/API>
+**Check out the API here:** <https://github.com/XanTheDragon/FastCastAPIDocs/wiki/API-Reference:-FastCast>
 
 **Get the Roblox code here:** <https://www.roblox.com/library/4453855787/FastCast-Redux>
 
