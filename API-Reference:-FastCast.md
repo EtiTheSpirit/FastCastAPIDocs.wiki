@@ -1,5 +1,5 @@
 # FastCast
-FastCast is the root type of the module. It allows access to creating new Caster objects.
+FastCast is the root type of the module. It allows access to creating new Caster objects, and is what is returned when you call `require()` on the module.
 
 # Constructors
 ### [Caster][1] FastCast.new()
