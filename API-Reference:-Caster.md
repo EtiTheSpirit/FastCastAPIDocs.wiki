@@ -24,7 +24,7 @@ Identical to the stock `Fire` method just above, with the addition of the `white
 
 If you need to conditionally ignore certain parts, consider using `canPierceFunction`.
 
-### void FireWithBlacklist ([Vector3][2] *origin*, [Vector3][2] *directionWithMagnitude*, Variant<Vector3, number> *velocity*, table *whitelist*, [[BasePart][3] *cosmeticBulletObject* = nil], [boolean *ignoreWater* = false], [[Vector3][2] *bulletAcceleration* = Vector3.new()], [[Function][7]<boolean, [BasePart][3], [Vector3][2], [Vector3][2], [Material][6]> *canPierceFunction* = nil])
+### void FireWithBlacklist ([Vector3][2] *origin*, [Vector3][2] *directionWithMagnitude*, Variant<Vector3, number> *velocity*, table *blacklist*, [[BasePart][3] *cosmeticBulletObject* = nil], [boolean *ignoreWater* = false], [[Vector3][2] *bulletAcceleration* = Vector3.new()], [[Function][7]<boolean, [BasePart][3], [Vector3][2], [Vector3][2], [Material][6]> *canPierceFunction* = nil])
 
 Identical to `FireWithWhitelist`, but it uses a blacklist instead of a whitelist. When this method is used, [BasePart][3]s that are in the blacklist will be ignored by this ray under all conditions. All other parts are factored in. It otherwise functions identically to `Fire`, so use that as a reference for what the parameters mean.
 
