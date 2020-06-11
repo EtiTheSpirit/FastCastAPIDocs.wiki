@@ -11,5 +11,8 @@ Construct a new [Caster][1] instance, which represents an entire gun or other pr
 ### boolean DebugLogging
 If true, verbose debug logging will be used, printing detailed information about what's going on during processing.
 
+### boolean VisualizeCasts
+If true, casts will be shown ray-by-ray, including pierces and hits.
+
 
 [1]: https://github.com/XanTheDragon/FastCastAPIDocs/wiki/API-Reference:-Caster
