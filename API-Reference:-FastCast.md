@@ -12,7 +12,7 @@ Construct a new [Caster][1] instance, which represents an entire gun or other pr
 If true, verbose debug logging will be used, printing detailed information about what's going on during processing.
 
 ### boolean VisualizeCasts
-If true, casts will be shown ray-by-ray, including pierces and hits.
+If true, casts will be shown ray-by-ray in the 3D world. Black cones will be used to visualize each ray segment, and red (or green) spheres will be used to show hits. A red cone signifies a raycast that was ignored due to bullet piercing. Green spheres indicate a hit that was ignored for the same reason. Red spheres indicate a cast that hit an object.
 
 
 [1]: https://github.com/XanTheDragon/FastCastAPIDocs/wiki/API-Reference:-Caster
