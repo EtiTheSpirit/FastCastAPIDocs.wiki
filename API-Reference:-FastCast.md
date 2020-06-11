@@ -1,4 +1,6 @@
 # FastCast
+**The current version is: FastCast 9.1.0**
+
 FastCast is the root type of the module. It allows access to creating new Caster objects, and is what is returned when you call `require()` on the module.
 
 # Constructors
