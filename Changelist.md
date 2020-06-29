@@ -1,5 +1,14 @@
 # This document goes over the changes made in any patches.
 
+## FastCast 10.0.0
+```diff
++ LengthChanged event now returns the segment velocity for the latest ray as requested by GFink
++ RayHit event and CanRayPierce callback also implement this
+* Fixed all bugs pertaining to physics casts clipping through things + being overall inaccurate.
+* Fixed a bug where cast visualization would create a cone adornment with no length for pierced casts
+* Swapped the colors between a hit and a pierce. Pierce hit markers are now red (like the cone) and hits are green.
+```
+
 ## FastCast 9.1.0
 ```diff
 + Added new built-in cast visualization. No more copying code from the example gun. This new visualization is very versatile and shows casts that are cancelled (due to piercing), as well as hits.
