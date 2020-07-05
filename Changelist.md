@@ -2,7 +2,7 @@
 
 ## FastCast 10.0.1
 ```diff
-* Fixed issue reported by Bloxxer_sama where the ray end event was missing the new segmentVelocity parameter. A zero-length vector will now be supplied for that parameter.
+* Fixed issue reported by Bloxxer_sama where the RayHit event was missing its segmentVelocity parameter if the ray exceeded its maximum length. A zero-length vector will now be supplied for that parameter.
 ```
 
 ## FastCast 10.0.0
