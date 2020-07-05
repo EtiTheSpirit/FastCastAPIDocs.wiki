@@ -18,7 +18,6 @@
 ```diff
 + Added new built-in cast visualization. No more copying code from the example gun. This new visualization is very versatile and shows casts that are cancelled (due to piercing), as well as hits.
 * Fixed a bug with piercing casts sometimes skipping embedded solid objects (e.g. a piercable wall with a layer of non-piercable stuff inside of it) (reported by dispeller)
-* POTENTIALLY fixed a bug causing physics casts falling through the floor or walls.
 ```
 
 ## FastCast 9.0.2
