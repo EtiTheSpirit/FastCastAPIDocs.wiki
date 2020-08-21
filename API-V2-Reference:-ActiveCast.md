@@ -13,6 +13,47 @@ A container storing information about the caster's state.
 ### [CastRayInfo][5] RayInfo
 A container storing information pertaining to actual raycasting.
 
+# Methods
+
+### void Update(*number* deltaTime)
+Update this cast, stating that `deltaTime` seconds has passed. This should not be called by the user.
+
+### *void* SetVelocity(*[Vector3][2]* velocity)
+Sets the velocity of this cast at this point in time to `velocity`.
+
+### *void* SetAcceleration(*[Vector3][2]* acceleration)
+Sets the acceleration of this cast at this point in time to `acceleration`.
+
+### *void* SetPosition(*[Vector3][2]* position)
+Sets the position of this cast at this point in time to `position`.
+
+### *[Vector3][2]* GetVelocity()
+Returns the velocity of the cast at this point in time.
+
+### *[Vector3][2]* GetAcceleration()
+Returns the acceleration of the cast at this point in time.
+
+### *[Vector3][2]* GetPosition()
+Returns the position of the cast at this point in time.
+
+### *void* AddVelocity(*[Vector3][2]* velocity)
+Adds `velocity` onto the current velocity of the cast.
+
+### *void* AddAcceleration(*[Vector3][2]* acceleration)
+Adds `acceleration` onto the current acceleration of the cast.
+
+### *void* AddPosition(*[Vector3][2]* position)
+Adds `position` onto the current position of the cast.
+
+### *void* Pause()
+Pause this ActiveCast, preventing it from simulating. This is identical to setting Paused = true.
+
+### *void* Resume()
+Resume this ActiveCast, causing it to simulate again. This is identical to setting Paused = false.
+
+### *void* Terminate()
+Terminate this ActiveCast, setting Live = false. Fires the `Terminated` event.
+
 # Events
 ###### n.b. Yes, these are almost the same as that of Caster. Caster fires for *all* ActiveCasts, whereas these events are specialized.
 
