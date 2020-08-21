@@ -7,10 +7,10 @@ An ActiveCast represents a bullet fired by a parent [Caster][1]. It contains met
 ### [Caster][1] Caster
 A reference to the [Caster][1] that created this ActiveCast from its Fire method.
 
-### [CasterStateInfo][4] StateInfo
+### [CastStateInfo][4] StateInfo
 A container storing information about the caster's state.
 
-### [CasterRayInfo][5] RayInfo
+### [CastRayInfo][5] RayInfo
 A container storing information pertaining to actual raycasting.
 
 # Events
