@@ -46,10 +46,10 @@ Adds `acceleration` onto the current acceleration of the cast.
 Adds `position` onto the current position of the cast.
 
 ### *void* Pause()
-Pause this ActiveCast, preventing it from simulating. This is identical to setting Paused = true.
+Pause this ActiveCast, preventing it from simulating. This is identical to setting Paused = true in `StateInfo`.
 
 ### *void* Resume()
-Resume this ActiveCast, causing it to simulate again. This is identical to setting Paused = false.
+Resume this ActiveCast, causing it to simulate again. This is identical to setting Paused = false in `StateInfo`.
 
 ### *void* Terminate()
 Terminate this ActiveCast, setting Live = false. Fires the `Terminated` event.
