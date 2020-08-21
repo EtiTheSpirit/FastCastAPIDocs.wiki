@@ -44,8 +44,8 @@ The amount of distance that this cast has traveled.
 ### *boolean* IsActivelySimulatingPierce
 An internal value intended to determine whether or not the system is calculating a pierce. This is used to make sure that the ray can't continue if a pierce calculation takes longer than a tick (and also error, because your pierce function should never yield!)
 
-### CastTrajectory[] Trajectories
-A list of [CastTrajectory][https://github.com/XanTheDragon/FastCastAPIDocs/wiki/API-V2-Reference:-CastTrajectory] objects that represent a specific section in time of simulation. A new instance of this object will be added to this list whenever a method that can change the behavior or motion of the projectile is called.
+### [CastTrajectory](https://github.com/XanTheDragon/FastCastAPIDocs/wiki/API-V2-Reference:-CastTrajectory)[] Trajectories
+A list of [CastTrajectory](https://github.com/XanTheDragon/FastCastAPIDocs/wiki/API-V2-Reference:-CastTrajectory) objects that represent a specific section in time of simulation. A new instance of this object will be added to this list whenever a method that can change the behavior or motion of the projectile is called.
 
 ***
 
