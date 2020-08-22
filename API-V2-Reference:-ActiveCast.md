@@ -63,13 +63,13 @@ Terminate this ActiveCast, setting Live = false. Fires the `Terminated` event.
 This event fires every time this ActiveCast updates. The `lastPoint` parameter is point the ray was at before it was moved. `rayDir` represents the direction of movement, and `displacement` represents how far it moved in that direction. To calculate the *current* point, use `lastPoint + (rayDir * displacement)`. `segmentVelocity` represents the velocity of the bullet at the time this event fired. `cosmeticBulletObject` is a reference to the cosmetic bullet passed into the Fire method (or nil if no such object was passed in)
 
 
-### *[RaycastResult][11], [Vector3][2], [Instance][5]* CastRayHit
+### *[RaycastResult][6], [Vector3][2], [Instance][5]* CastRayHit
 ###### In order, the five parameters are named: result, segmentVelocity, cosmeticBulletObject
 
 This event fires when when this ActiveCast runs into something and is terminated The first parameter references the [ActiveCast][8] that fired this event. The returned [RaycastResult][11] is the result of the ray that caused this hit to occur. `segmentVelocity` is the velocity of the bullet at the time of the hit, and `cosmeticBulletObject` is a reference to the passed in cosmetic bullet.
 
 
-### *[RaycastResult][11], [Vector3][2], [Instance][3]* CastRayPierced
+### *[RaycastResult][6], [Vector3][2], [Instance][3]* CastRayPierced
 ###### In order, the five parameters are named: result, segmentVelocity, cosmeticBulletObject
 
 This functions absolutely identically to RayHit with the exception that it instead fires when the ray pierces something. This will never fire if `canPierceFunction` is `nil`.
@@ -82,3 +82,4 @@ Fired when this ActiveCast is terminated and its Live property is set to false.
 [3]:https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Custom-Classes#rbxluascriptsignal
 [4]:https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Custom-Classes#caststateinfo
 [5]:https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Custom-Classes#castrayinfo
+[6]:https://developer.roblox.com/en-us/api-reference/datatype/RaycastResult
