@@ -57,7 +57,7 @@ Terminate this ActiveCast, setting Live = false. Fires the `Terminated` event.
 # Events
 ###### n.b. Yes, these are almost the same as that of Caster. Caster fires for *all* ActiveCasts, whereas these events are specialized.
 
-### *[Vector3][2], [Vector3][2], number, [Vector3][2] [BasePart][5]* LengthChanged
+### *[Vector3][2], [Vector3][2], number, [Vector3][2], [BasePart][5]* LengthChanged
 ###### In order, the five parameters are named: lastPoint, rayDir, displacement, segmentVelocity, cosmeticBulletObject
 
 This event fires every time this ActiveCast updates. The `lastPoint` parameter is point the ray was at before it was moved. `rayDir` represents the direction of movement, and `displacement` represents how far it moved in that direction. To calculate the *current* point, use `lastPoint + (rayDir * displacement)`. `segmentVelocity` represents the velocity of the bullet at the time this event fired. `cosmeticBulletObject` is a reference to the cosmetic bullet passed into the Fire method (or nil if no such object was passed in)
