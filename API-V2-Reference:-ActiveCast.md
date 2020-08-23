@@ -13,6 +13,9 @@ A container storing information about the caster's state.
 ### [CastRayInfo][5] RayInfo
 A container storing information pertaining to actual raycasting.
 
+### table UserData
+A table where the user can store arbitrary information pertaining to this ActiveCast.
+
 # Methods
 
 ### void Update(*number* deltaTime)
