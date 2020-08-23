@@ -29,8 +29,8 @@ Causes this event to disconnect from its parent RBXLuaScriptSignal (it will neve
 A CastStateInfo represents information pertaining to an ActiveCast's simulation information.
 
 # Properties
-### *boolean* Live
-Represents if this ActiveCast is running. If this is false, attempting to use the ActiveCast will throw an error.
+### *[RBXScriptSignal][1]* UpdateConnection
+The underlying RBXScriptSignal that is connected to one of RunService's update methods to update the parent ActiveCast.
 
 ### *boolean* Paused
 Represents whether or not this ActiveCast should be simulating. If true, the cast will freeze and not simulate any physics data.
@@ -55,7 +55,7 @@ A CastRayInfo stores information about how to fire rays in a given ActiveCast.
 # Properties
 
 ### *RaycastParams* Parameters
-The RaycastParams used in all raycasts from this ActiveCast. This can be freely edited.
+The RaycastParams used in all raycasts from this ActiveCast. This can be freely edited. When the ActiveCast is instantiated, the input parameters are cloned, and this property is set to the clone instance.
 
 ### *WorldRoot* WorldRoot
 The WorldRoot that this ActiveCast should simulate in. By default, it is equal to whatever its parent Caster is set to, but can be changed at any time.
@@ -68,3 +68,5 @@ A reference to the input cosmetic bullet from the parent Caster's Fire method. S
 
 ### *function* CanPierceCallback
 A reference to the input pierce function from the parent Caster's Fire method. See Caster for more information.
+
+[1]:https://developer.roblox.com/en-us/api-reference/datatype/RBXScriptSignal
