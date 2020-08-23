@@ -16,6 +16,23 @@ Most importantly, `canPierceFunction` is a function that takes in the following 
 
 This first parameter is a reference to the [ActiveCast][8] that fired the function, since this function may be used across many different instances. The second parameter is the result of the latest ray hit that should be checked, and the final parameter is the velocity of the projectile at the time it hit.
 
+# Events
+### *[ActiveCast][8], [Vector3][2], [Vector3][2], number, [Vector3][2], [BasePart][3]* LengthChanged
+###### In order, the parameters are named: casterThatFired, lastPoint, rayDir, displacement, segmentVelocity, cosmeticBulletObject
+This event fires every time any ray fired by this Caster updates and moves. The lastPoint parameter is point the ray was at before it was moved. rayDir represents the direction of movement, and displacement represents how far it moved in that direction. To calculate the current point, use lastPoint + (rayDir * displacement). segmentVelocity represents the velocity of the bullet at the time this event fired. cosmeticBulletObject is a reference to the cosmetic bullet passed into the Fire method (or nil if no such object was passed in)
+
+### *[ActiveCast][8], [RaycastResult][11], [Vector3][2], [Instance][5]* RayHit
+###### In order, the parameters are named: casterThatFired, result, segmentVelocity, cosmeticBulletObject
+This event fires when any ray fired by this Caster runs into something and is terminated. The first parameter references the ActiveCast that fired this event. The returned RaycastResult is the result of the ray that caused this hit to occur. segmentVelocity is the velocity of the bullet at the time of the hit, and cosmeticBulletObject is a reference to the passed in cosmetic bullet. This will not fire if the ray hits nothing and instead reaches its maximum distance.
+
+### *[ActiveCast][8], [RaycastResult][11], [Vector3][2], [Instance][5]* RayPierced
+###### In order, the parameters are named: casterThatFired, result, segmentVelocity, cosmeticBulletObject
+This functions absolutely identically to RayHit with the exception that it instead fires when the ray pierces something. This will never fire if canPierceFunction is nil.
+
+### *[ActiveCast][8]* RayTerminating
+###### In order, the parameters are named: casterThatFired
+This event fires just before a ray is terminated. This will always fire after RayHit, if the ray hits something. If the ray reaches its maximum distance without hitting anything, then only this event will fire.
+
 [1]:https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Custom-Classes#rbxluascriptsignal
 [2]:https://developer.roblox.com/api-reference/datatype/Vector3
 [3]:https://developer.roblox.com/api-reference/class/BasePart
