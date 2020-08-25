@@ -29,7 +29,7 @@ This event fires when any ray fired by this Caster runs into something and is te
 ###### In order, the parameters are named: casterThatFired, result, segmentVelocity, cosmeticBulletObject
 This functions absolutely identically to RayHit with the exception that it instead fires when the ray pierces something. This will never fire if canPierceFunction is nil.
 
-### *[ActiveCast][8]* RayTerminating
+### *[ActiveCast][8]* CastTerminating
 ###### In order, the parameters are named: casterThatFired
 This event fires just before a ray is terminated. This will always fire after RayHit, if the ray hits something. If the ray reaches its maximum distance without hitting anything, then only this event will fire.
 
