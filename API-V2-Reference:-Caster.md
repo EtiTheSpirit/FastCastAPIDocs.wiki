@@ -31,7 +31,9 @@ This functions absolutely identically to RayHit with the exception that it inste
 
 ### *[ActiveCast][8]* CastTerminating
 ###### In order, the parameters are named: casterThatFired
-This event fires just before a ray is terminated. This will always fire after RayHit, if the ray hits something. If the ray reaches its maximum distance without hitting anything, then only this event will fire.
+This event fires while a ray is terminating (so *after* RayHit has fired, if applicable, but *before* all of the data in the ActiveCast is disposed of, which means that it *is* still safe to access cast information in this event.)
+
+This will always fire after RayHit, if the ray hits something. If the ray reaches its maximum distance without hitting anything, then only this event will fire.
 
 [1]:https://github.com/XanTheDragon/FastCastAPIDocs/wiki/Custom-Classes#rbxluascriptsignal
 [2]:https://developer.roblox.com/api-reference/datatype/Vector3
