@@ -7,6 +7,7 @@ The target [WorldRoot][9] that this Caster runs in by default. Its default value
 
 # Methods
 ### *[ActiveCast][8]* Fire(*[Vector3][2]* origin, *Variant<[Vector3][2], number>* velocity, *[Vector3][2]* acceleration, *[Vector3][2]* directionWithMagnitude, *[Instance][5]* cosmeticBulletObject, *[RaycastParams][10]* raycastParams, *[Func][12]<boolean, [ActiveCast][8], [RaycastResult][11], [Vector3][2]>* canPierceFunction)
+`⚠️ Ensure your pierce function is as efficient as possible! If it takes longer than a single tick to finish running, FastCast will throw an error.`<br/>
 
 Fires a ray from this Caster. This actively simulated ray ("bullet") is represented as an object referred to as an [ActiveCast][8]. The velocity parameter can either be a number or a [Vector3][2]. If it is a number, it will be in the same direction as `directionWithMagnitude`. Acceleration determines a constant force that is applied to the bullet as it flies. `directionWithMagnitude` represents the direction the bullet will travel (if `velocity` was a number) as well as the maximum distance it can travel.
 
