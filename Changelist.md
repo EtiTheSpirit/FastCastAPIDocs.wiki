@@ -1,5 +1,34 @@
 # This document goes over the changes made in any patches.
 
+## FastCast 11.1.1
+```diff
+* Fixed a number of performance regressions
+* Fixed a bug where SetVelocity/Acceleration/Position would actually add values, and AddVelocity/... would add the value * 2
+```
+
+## FastCast 11.1.0
+```diff
++ Moved events back to Caster
++ Added CastTerminated event to Caster
++ All events now fire with a reference to the ActiveCast that raised them (since a caster can be simulating several casts at once)
+* Investigating performance regressions
+* Fixed a number of issues reported.
+```
+
+## FastCast 11.0.0
+```diff
++ Added new ActiveCast class to represent individual bullets.
++ Raycasting API for WorldRoot is now used.
++ Added new methods for getting/setting/adding to the velocity, acceleration, or position of casts during runtime.
++ Added new RayPierced method which fires identically to RayHit with the exception that it fires on a pierce.
++ ActiveCasts now contain the RayHit, LengthChanged, and RayPierced events.
++ Added new Terminated event for when casts terminate.
+* Complete reconstruction of the module's internal code.
+* Changed the event parameters for RayHit, LengthChanged, and RayPierced to use the new WorldRoot API.
+```
+
+***
+
 ## FastCast 10.0.1
 ```diff
 * Fixed issue reported by Bloxxer_sama where the RayHit event was missing its segmentVelocity parameter if the ray exceeded its maximum length. A zero-length vector will now be supplied for that parameter.
@@ -13,6 +42,8 @@
 * Fixed a bug where cast visualization would create a cone adornment with no length for pierced casts
 * Swapped the colors between a hit and a pierce. Pierce hit markers are now red (like the cone) and hits are green.
 ```
+
+***
 
 ## FastCast 9.1.0
 ```diff
@@ -29,13 +60,15 @@
 ```diff
 * Fixed bug reported by 0_1195 where FireWithWhitelist and FireWithBlacklist did not allow for the use of piercing.
 ```
-***
+
 ## FastCast 9.0.0
 ```diff
 + Added bullet piercing. See docs for more info.
 + Added some debug logging which is disabled by default.
 ```
+
 ***
+
 ## FastCast 8.1.1
 ```diff
 * Fix bug reported by user Spooce -- Failing to pass in bulletAcceleration caused the physics calulation function to error.
@@ -47,7 +80,7 @@
 * Organized the code a little bit.
 ```
 <a href="https://devforum.roblox.com/t/making-a-combat-game-with-ranged-weapons-fastcast-may-be-the-module-for-you/133474/132?u=etithespirit">Click here to see the request</a>
-***
+
 ## FastCast 8.0.0 // FastCast Redux Release
 ```diff
 + Complete rewrite of the entire module from the ground up. Code is far more efficient and clean.
@@ -56,7 +89,7 @@
 - Removed global IgnoreDescendantsInstance property. This is now specified per-fire.
 - Removed global ExtraForce property. This has been merged with Gravity.
 ```
-***
+
 ## FastCast 7.0.0
 ```diff
 + Added new BulletAcceleration parameter. Specifying this allows you to apply acceleration on a per-bullet basis (As an alternative to Caster.ExtraForce)
@@ -73,6 +106,8 @@
 - Deprecated NoThread property. Having this set to true will cause a warning to be thrown.
 ```
 
+***
+(Documentation Missing)
 ***
 
 ## FastCast 5.1.0
