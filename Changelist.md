@@ -1,5 +1,10 @@
 # This document goes over the changes made in any patches.
 
+## FastCast 11.1.2
+```diff
+* Fixed a bug causing Pause and Resume to completely fail.
+```
+
 ## FastCast 11.1.1
 ```diff
 * Fixed a number of performance regressions
