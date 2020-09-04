@@ -1,3 +1,1 @@
-# This is obsolete.
-
-Check out the dedicated website instead: https://etithespirit.github.io/FastCastAPIDocs/
+# This is obsolete. Visit https://etithespirit.github.io/FastCastAPIDocs/ instead.
