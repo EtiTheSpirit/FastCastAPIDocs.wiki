@@ -1,3 +1,5 @@
+# This is obsolete. Visit https://etithespirit.github.io/FastCastAPIDocs/ instead.
+
 FastCast is the root class of the modules and offers the surface level methods required to make it work.
 
 # Constructors
