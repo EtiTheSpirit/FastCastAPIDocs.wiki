@@ -1,4 +1,4 @@
-# This is obsolete. Visit https://etithespirit.github.io/FastCastAPIDocs/changelogs/ instead.
+# This is obsolete. Visit https://etithespirit.github.io/FastCastAPIDocs/changelog/ instead.
 
 ## FastCast 11.1.2
 ```diff
