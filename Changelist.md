@@ -1,4 +1,4 @@
-# This document goes over the changes made in any patches.
+# This is obsolete. Visit https://etithespirit.github.io/FastCastAPIDocs/changelogs/ instead.
 
 ## FastCast 11.1.2
 ```diff
