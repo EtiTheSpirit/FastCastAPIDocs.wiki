@@ -1,3 +1,5 @@
+# This is obsolete. Visit https://etithespirit.github.io/FastCastAPIDocs/ instead.
+
 # Caster
 A caster is an object that represents a type of ranged weapon (or whatever the module is representing). It provides a means of firing projectiles as well as keeping track of these projectiles. It is analogous to a gun or other firing mechanism.
 
