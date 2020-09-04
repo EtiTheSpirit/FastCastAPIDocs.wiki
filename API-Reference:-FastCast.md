@@ -1,3 +1,5 @@
+# This is obsolete. Visit https://etithespirit.github.io/FastCastAPIDocs/ instead.
+
 # FastCast
 **The current version is: FastCast 9.1.0**
 
