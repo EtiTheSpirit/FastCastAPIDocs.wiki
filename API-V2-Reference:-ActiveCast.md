@@ -1,3 +1,5 @@
+# This is obsolete. Visit https://etithespirit.github.io/FastCastAPIDocs/ instead.
+
 # ActiveCast
 
 An ActiveCast represents a bullet fired by a parent [Caster][1]. It contains methods of accessing the physics data of this specific bullet at any given time, as well as methods to alter its trajectory during runtime.
