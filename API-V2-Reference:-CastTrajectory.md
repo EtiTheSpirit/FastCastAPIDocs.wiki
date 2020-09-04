@@ -1,3 +1,5 @@
+# This is obsolete. Visit https://etithespirit.github.io/FastCastAPIDocs/ instead.
+
 # CastTrajectory
 
 A CastTrajectory is an object that represents a segment of an ActiveCast's trajectory. ActiveCasts are graphed as [Piecewise Functions](https://www.mathsisfun.com/sets/functions-piecewise.html), so this object represents one of the cases.
